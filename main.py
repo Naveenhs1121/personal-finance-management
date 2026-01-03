@@ -11,7 +11,7 @@ from database import create_budget_table
 from database import set_budget
 from database import get_budget_for_category, get_total_expense_for_category
 from database import backup_database, restore_database
-
+#personal finance 
 create_user_table()
 create_transaction_table()
 create_budget_table()
